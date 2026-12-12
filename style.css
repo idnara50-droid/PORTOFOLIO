@@ -41,6 +41,7 @@ figcaption{position:absolute;bottom:12px;left:12px;background:#080808;color:#fff
 .open{display:block;background:none;border:0;text-align:left;width:100%;height:100%;padding:0}.open:focus-visible{outline-offset:-4px}
 .cover{position:relative;display:grid;align-content:end;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(145deg,#6e281d,#1f1311 72%);padding:16px}.cover-video-ai{background:linear-gradient(145deg,#542562,#1c121e 72%)}.cover-kol-radar{background:linear-gradient(145deg,#1b4355,#121b21 72%)}.cover-jc-sticker{background:linear-gradient(145deg,#6a411d,#231910 72%)}.cover-naraconnect{background:linear-gradient(145deg,#254d38,#10211a 72%)}
 .cover img{position:absolute;width:100%;height:100%;object-fit:cover;transition:transform .3s}.card:hover img{transform:scale(1.035)}
+.cover-series img{inset:0;object-position:center 49%}
 .cover-label,.go{position:relative;justify-self:start;background:#080808eb;color:#fff;font-size:11px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:5px}.go{position:absolute;right:12px;top:12px;border-radius:100px;padding:4px 10px;font-size:18px}
 .card-body{padding:15px 17px 18px}.card h3,.job h3{margin:2px 0;font-size:clamp(18px,2.4vw,27px);line-height:1.25}.card p,.job p{margin:6px 0 0}
 .jobs{margin-top:27px}.job{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:1fr 2fr;gap:12px}.job strong{font-size:14px}
